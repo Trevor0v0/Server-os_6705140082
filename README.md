@@ -21,3 +21,4 @@
 | Lab 12: systemd Services | [lab_12](lab_12) |
 | Lab 13: Firewall and Server Security | [lab_13](lab_13) |
 ```[cite: 54, 55]
+| DNS Flags Challenge | [dns_challange](dns_challange) |
